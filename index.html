@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI & Agentic Solutions Certification Roadmap</title>
+    <meta name="description" content="Curated Microsoft ESI Low-Code AI and Agentic Certification Pathway Roadmap showing interactive dependency maps, prerequisites, and Sydney/NSW corporate job market valuation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #030611;
+            --panel-bg: rgba(9, 15, 35, 0.55);
+            --card-bg: rgba(13, 22, 47, 0.45);
+            --card-border: rgba(255, 255, 255, 0.06);
+            --card-border-hover: rgba(255, 255, 255, 0.12);
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --text-muted: #6b7280;
+
+            /* Stream & Glow Colors */
+            --color-business: #10b981;
+            --color-business-gradient: linear-gradient(135deg, #10b981, #059669);
+            --color-business-glow: rgba(16, 185, 129, 0.18);
+
+            --color-lowcode: #06b6d4;
+            --color-lowcode-gradient: linear-gradient(135deg, #06b6d4, #3b82f6);
+            --color-lowcode-glow: rgba(6, 182, 212, 0.18);
+
+            --color-technical: #6366f1;
+            --color-technical-gradient: linear-gradient(135deg, #6366f1, #4f46e5);
+            --color-technical-glow: rgba(99, 102, 241, 0.18);
+
+            --color-applied: #f59e0b;
+            --color-applied-gradient: linear-gradient(135deg, #f59e0b, #d97706);
+            --color-applied-glow: rgba(245, 158, 11, 0.18);
+
+            --color-expert: #d946ef;
+            --color-expert-gradient: linear-gradient(135deg, #d946ef, #8b5cf6);
+            --color-expert-glow: rgba(217, 70, 239, 0.25);
+            
+            --color-expert-pl: #ec4899;
+            --color-expert-pl-gradient: linear-gradient(135deg, #ec4899, #be185d);
+            --color-expert-pl-glow: rgba(236, 72, 153, 0.22);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(217, 70, 239, 0.06) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+            background-attachment: fixed;
+            padding: 2.5rem 1.5rem;
+        }
+
+        /* Ambient background movement */
+        .ambient-glow {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 70%);
+            top: -100px;
+            left: 20%;
+            pointer-events: none;
+            z-index: 0;
+            animation: float 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(100px, 50px) scale(1.1); }
+        }
+
+        header {
+            max-width: 1500px;
+            margin: 0 auto 3rem auto;
+            position: relative;
+            z-index: 10;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        @media (max-width: 900px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1.5rem;
+            }
+        }
+
+        .header-title-area h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            background: linear-gradient(135deg, #ffffff 30%, #c7d2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-title-area p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            max-width: 800px;
+        }
+
+        .sydney-badge {
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.25);
+            border-radius: 12px;
+            padding: 0.75rem 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .sydney-badge-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #6366f1;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #6366f1;
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0% { opacity: 0.4; }
+            50% { opacity: 1; }
+            100% { opacity: 0.4; }
+        }
+
+        .sydney-badge-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: #c7d2fe;
+            text-transform: uppercase;
+        }
+
+        /* main App Layout Grid */
+        .app-layout {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 2.5rem;
+            max-width: 1500px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 10;
+            align-items: start;
+        }
+
+        @media (max-width: 1200px) {
+            .app-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* left Side: Interactive Map */
+        .map-section {
+            width: 100%;
+            position: relative;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            background: var(--panel-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 1.5rem;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            gap: 3rem; /* Compact row gaps */
+        }
+
+        /* SVG Connections Canvas */
+        .connection-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Flow animations along paths */
+        @keyframes flow {
+            to {
+                stroke-dashoffset: -30;
+            }
+        }
+
+        .conn-line {
+            transition: stroke 0.3s ease, stroke-width 0.3s ease, opacity 0.3s ease;
+        }
+
+        .conn-line.active {
+            stroke-dasharray: 6, 4;
+            animation: flow 1.2s linear infinite;
+            stroke-width: 3px !important;
+            opacity: 0.85 !important;
+            filter: drop-shadow(0 0 4px var(--active-color, #6366f1));
+        }
+
+        /* Rows and Swimlanes representing Tiers */
+        .tier-row {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            position: relative;
+            z-index: 5;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .tier-label-overlay {
+            position: absolute;
+            left: 0;
+            top: -2.2rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            border-left: 2px solid rgba(255, 255, 255, 0.15);
+            padding-left: 0.75rem;
+        }
+
+        /* Certification Card styling */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 14px;
+            padding: 1rem;
+            position: relative;
+            cursor: pointer;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 125px;
+            width: 250px;
+            flex-shrink: 0;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border-radius: 18px;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            transition: background 0.3s ease;
+        }
+
+        /* Stream-specific card accent setups */
+        .card.stream-business { --glow-color: var(--color-business); --glow-gradient: var(--color-business-gradient); }
+        .card.stream-lowcode { --glow-color: var(--color-lowcode); --glow-gradient: var(--color-lowcode-gradient); }
+        .card.stream-technical { --glow-color: var(--color-technical); --glow-gradient: var(--color-technical-gradient); }
+        .card.stream-applied { --glow-color: var(--color-applied); --glow-gradient: var(--color-applied-gradient); }
+        .card.stream-expert { --glow-color: var(--color-expert); --glow-gradient: var(--color-expert-gradient); }
+        .card.stream-expert-pl { --glow-color: var(--color-expert-pl); --glow-gradient: var(--color-expert-pl-gradient); }
+
+        /* Card Interactive States */
+        .card:hover, .card.highlighted {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 15px rgba(255, 255, 255, 0.02);
+            z-index: 10;
+        }
+
+        .card:hover::before, .card.highlighted::before {
+            background: var(--glow-gradient);
+        }
+
+        .card.current {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--glow-color);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 20px var(--glow-color);
+            z-index: 12;
+        }
+
+        /* Focus mode spotlight shading */
+        .map-container.focus-mode .card:not(.highlighted) {
+            opacity: 0.15;
+            filter: grayscale(80%) blur(1px);
+        }
+
+        /* Card Contents */
+        .card-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+
+        .card-level-badge {
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+        }
+
+        .card-code-tag {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 800;
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .tag-emerald { background: var(--color-business-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+        .tag-cyan { background: var(--color-lowcode-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+        .tag-indigo { background: var(--color-technical-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+        .tag-gold { background: var(--color-applied-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+        .tag-fuchsia { background: var(--color-expert-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+        .tag-pink { background: var(--color-expert-pl-gradient); text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+
+        .card-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            line-height: 1.25;
+            color: #fff;
+            margin-bottom: 0.25rem;
+        }
+
+        .card-brief {
+            font-size: 0.72rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.75rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            line-height: 1.35;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 0.5rem;
+            font-size: 0.68rem;
+        }
+
+        .card-metric {
+            color: var(--text-secondary);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .card-metric svg {
+            fill: var(--text-secondary);
+        }
+
+        .card-badge-status {
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.6rem;
+            letter-spacing: 0.05em;
+        }
+
+        .status-target { color: #34d399; }
+        .status-optional { color: #818cf8; }
+        .status-skills { color: #fbbf24; }
+        .status-expert { color: #f472b6; }
+
+        /* Card visual header configurations */
+        .card-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.4rem;
+        }
+
+        /* right Side: Sticky Explorer Panel */
+        .explorer-section {
+            position: sticky;
+            top: 2.5rem;
+            width: 100%;
+        }
+
+        .explorer-panel {
+            background: var(--panel-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 2.2rem;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .explorer-panel::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border-radius: 24px;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.01));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .explorer-empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            flex-grow: 1;
+            padding: 3rem 1rem;
+            color: var(--text-secondary);
+        }
+
+        .explorer-empty-state svg {
+            margin-bottom: 1.5rem;
+            stroke: var(--text-muted);
+            animation: bounce 3s infinite ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .explorer-empty-state h3 {
+            font-family: 'Outfit', sans-serif;
+            color: #fff;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .explorer-empty-state p {
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        /* Explorer Active Content styles */
+        .explorer-active-content {
+            display: none;
+            flex-direction: column;
+            gap: 1.5rem;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .exp-header {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 1rem;
+        }
+
+        .exp-badge-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .exp-stream-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #818cf8;
+        }
+
+        .exp-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.2;
+            margin-top: 0.25rem;
+        }
+
+        .exp-desc-box {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+            padding: 1rem;
+        }
+
+        .exp-metrics-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .exp-metric-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+            padding: 0.85rem;
+        }
+
+        .exp-metric-label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .exp-metric-val {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .exp-section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .exp-list-item {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.4rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .exp-list-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 4px;
+            height: 4px;
+            background-color: var(--active-color, #6366f1);
+            border-radius: 50%;
+        }
+
+        /* ESI Cues box */
+        .exp-esi-action-box {
+            background: rgba(16, 185, 129, 0.05);
+            border: 1px dashed rgba(16, 185, 129, 0.2);
+            border-radius: 12px;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        .exp-esi-action-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #34d399;
+            margin-bottom: 0.25rem;
+        }
+
+        .exp-esi-action-text {
+            font-size: 0.8rem;
+            color: #a7f3d0;
+            line-height: 1.4;
+        }
+
+        /* Flow and Direction Indicators */
+        .legend-area {
+            max-width: 1500px;
+            margin: 2rem auto 0 auto;
+            background: var(--panel-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 1rem 2rem;
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .legend-area {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        .legend-streams {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .legend-color-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .legend-instruction {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #c7d2fe;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ambient-glow"></div>
+
+    <header>
+        <div class="header-title-area">
+            <h1>Interactive ESI AI Certification Flow</h1>
+            <p>An elite, interactive low-code career architect roadmap. Trace prerequisite pathways, study efforts, and Sydney enterprise salary valuations.</p>
+        </div>
+        <div class="sydney-badge">
+            <div class="sydney-badge-dot"></div>
+            <span class="sydney-badge-text">NSW Corporate Market Baseline</span>
+        </div>
+    </header>
+
+    <div class="app-layout">
+        
+        <!-- LEFT COLUMN: PATHWAY MAP -->
+        <div class="map-section">
+            <div class="map-container" id="map-container">
+                
+                <!-- SVG Connector Lines Container -->
+                <svg class="connection-canvas" id="connection-svg"></svg>
+
+                <!-- TIER 3: EXPERT PEAKS -->
+                <div class="tier-row">
+                    <div class="tier-label-overlay">Tier 3: Enterprise Strategy &amp; Expert Peak</div>
+                    
+                    <!-- AB-100 -->
+                    <div class="card stream-expert" id="ab-100" data-exam="ab-100">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Expert Peak</span>
+                            <span class="card-code-tag tag-fuchsia">AB-100</span>
+                        </div>
+                        <h3 class="card-title">Agentic AI Business Architect</h3>
+                        <p class="card-brief">Pinnacle credential validating stateful multi-agent orchestrations, MCP, A2A protocols, ROI, and governance.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                4-6 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Crown Peak Goal</span>
+                        </div>
+                    </div>
+
+                    <!-- PL-600 -->
+                    <div class="card stream-expert-pl" id="pl-600" data-exam="pl-600">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Expert Peak</span>
+                            <span class="card-code-tag tag-pink">PL-600</span>
+                        </div>
+                        <h3 class="card-title">Power Platform Architect</h3>
+                        <p class="card-brief">Gold-standard enterprise title governing complex tenant structures, environment strategy, ALM pipelines, and security.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                4 Weeks
+                            </span>
+                            <span class="card-badge-status status-expert">Enterprise Expert</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIER 2: ASSOCIATE LEVEL -->
+                <div class="tier-row">
+                    <div class="tier-label-overlay">Tier 2: Applied Associate Specializations</div>
+                    
+                    <!-- AB-730 -->
+                    <div class="card stream-business" id="ab-730" data-exam="ab-730">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Associate</span>
+                            <span class="card-code-tag tag-emerald">AB-730</span>
+                        </div>
+                        <h3 class="card-title">AI Business Professional</h3>
+                        <p class="card-brief">Validates prompt engineering libraries, M365 Copilot workflow integrations, and no-code business value metrics.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                2-3 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">No-Code S-Tier</span>
+                        </div>
+                    </div>
+
+                    <!-- AB-410 -->
+                    <div class="card stream-lowcode" id="ab-410" data-exam="ab-410">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Associate</span>
+                            <span class="card-code-tag tag-cyan">AB-410</span>
+                        </div>
+                        <h3 class="card-title">Intelligent Apps Builder</h3>
+                        <p class="card-brief">Low-code sweet spot. Builds visual canvas/model-driven apps, automates processes, and structures Dataverse models.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                3-4 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Low-Code S-Tier</span>
+                        </div>
+                    </div>
+
+                    <!-- AB-620 -->
+                    <div class="card stream-technical" id="ab-620" data-exam="ab-620">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Associate</span>
+                            <span class="card-code-tag tag-indigo">AB-620</span>
+                        </div>
+                        <h3 class="card-title">AI Agent Builder Associate</h3>
+                        <p class="card-brief">Validates visual agentic topic design, multi-agent frameworks, JSON integrations, OpenAPI, and A2A/MCP protocols.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                2-3 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Vibe-Coding S-Tier</span>
+                        </div>
+                    </div>
+
+                    <!-- AI-103 -->
+                    <div class="card stream-technical" id="ai-103" data-exam="ai-103">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Associate</span>
+                            <span class="card-code-tag tag-indigo">AI-103</span>
+                        </div>
+                        <h3 class="card-title">Azure AI Apps &amp; Agents Developer</h3>
+                        <p class="card-brief">Validates designing and deploying Azure AI solutions using Python scripts and Microsoft Foundry pipelines. S-Tier Vibe Coder target.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                3-4 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Vibe-Coding Target</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIER 1: CONCEPTUAL FOUNDATIONS -->
+                <div class="tier-row">
+                    <div class="tier-label-overlay">Tier 1: Cloud &amp; Low-Code conceptual Baselines</div>
+                    
+                    <!-- AI-900 -->
+                    <div class="card stream-business" id="ai-900" data-exam="ai-900">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Fundamentals</span>
+                            <span class="card-code-tag tag-emerald">AI-900</span>
+                        </div>
+                        <h3 class="card-title">Azure AI Fundamentals</h3>
+                        <p class="card-brief">100% No-Code foundational overview of machine learning workloads, Cognitive Services, NLP, and Responsible AI.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                1-2 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Baseline Target</span>
+                        </div>
+                    </div>
+
+                    <!-- AI-901 -->
+                    <div class="card stream-technical" id="ai-901" data-exam="ai-901">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Fundamentals</span>
+                            <span class="card-code-tag tag-indigo">AI-901</span>
+                        </div>
+                        <h3 class="card-title">Azure AI Fundamentals (Beta)</h3>
+                        <p class="card-brief">Junior developer conceptual extension. Introduces programmatic Python syntax call baselines and Microsoft Foundry.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                2 Weeks
+                            </span>
+                            <span class="card-badge-status status-optional">Conceptual Booster</span>
+                        </div>
+                    </div>
+
+                    <!-- PL-900 -->
+                    <div class="card stream-lowcode" id="pl-900" data-exam="pl-900">
+                        <div class="card-header-row">
+                            <span class="card-level-badge">Fundamentals</span>
+                            <span class="card-code-tag tag-cyan">PL-900</span>
+                        </div>
+                        <h3 class="card-title">Power Platform Fundamentals</h3>
+                        <p class="card-brief">Conceptual primer covering visual design scopes of Power Apps, Power Automate, Dataverse, and simple chatbots.</p>
+                        <div class="card-footer">
+                            <span class="card-metric">
+                                <svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                1-2 Weeks
+                            </span>
+                            <span class="card-badge-status status-target">Low-Code Primer</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: STICKY EXPLORER PANEL -->
+        <div class="explorer-section">
+            <div class="explorer-panel" id="explorer-panel">
+                
+                <!-- EMPTY STATE (Default) -->
+                <div class="explorer-empty-state" id="explorer-empty">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.042 9.152c.582.448 1.148.89 1.676 1.345m-1.676-1.345c-.528-.407-1.148-.89-1.676-1.345m1.676 1.345l1.676-1.345M13.366 7.807L11.69 9.152m1.676-1.345c.528.407 1.148.89 1.676 1.345m-1.676-1.345L11.69 6.462m4.028 4.035c-.528-.407-1.148-.89-1.676-1.345M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <h3>Explore Your AI Pathways</h3>
+                    <p>Hover over or click any certification card on the left grid. The connecting flow-paths will light up, tracing exact prerequisites, study scopes, and high-end Sydney salary potentials.</p>
+                </div>
+
+                <!-- ACTIVE CONTENT (Loaded via JS) -->
+                <div class="explorer-active-content" id="explorer-active">
+                    <div class="exp-header">
+                        <div class="exp-badge-row">
+                            <span class="exp-stream-label" id="exp-stream">Stream</span>
+                            <span class="card-level-badge" id="exp-level">Level</span>
+                        </div>
+                        <h2 class="exp-title" id="exp-title">Certification Name</h2>
+                        <span class="card-code-tag" id="exp-code" style="display: inline-block; margin-top: 0.5rem;">Code</span>
+                    </div>
+
+                    <div class="exp-desc-box" id="exp-desc">
+                        A detailed description of the certification objectives, target audience, and business relevance.
+                    </div>
+
+                    <div class="exp-metrics-grid">
+                        <div class="exp-metric-card">
+                            <div class="exp-metric-label">Study Duration</div>
+                            <div class="exp-metric-val" id="exp-duration">2-3 Weeks</div>
+                        </div>
+                        <div class="exp-metric-card">
+                            <div class="exp-metric-label">Exam Length</div>
+                            <div class="exp-metric-val" id="exp-exam-length">120 min</div>
+                        </div>
+                        <div class="exp-metric-card">
+                            <div class="exp-metric-label">ESI pricing value</div>
+                            <div class="exp-metric-val" id="exp-cost" style="color: #34d399;">100% Free</div>
+                        </div>
+                        <div class="exp-metric-card">
+                            <div class="exp-metric-label">Sydney salary potential</div>
+                            <div class="exp-metric-val" id="exp-salary" style="color: #a7f3d0;">$160k AUD</div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="exp-section-title">Core Assessed Domains</h4>
+                        <div id="exp-topics-list">
+                            <!-- Injected by JS -->
+                        </div>
+                    </div>
+
+                    <div class="exp-metric-card" style="margin-top: 0.25rem;">
+                        <div class="exp-metric-label">Target Sydney Roles</div>
+                        <div class="exp-metric-val" id="exp-roles" style="font-size: 0.85rem; color: #cbd5e1;">Roles</div>
+                    </div>
+
+                    <div class="exp-esi-action-box">
+                        <div class="exp-esi-action-title">Actionable ESI portal activation</div>
+                        <p class="exp-esi-action-text" id="exp-learning-path">Activated via learning track.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM LEGEND PANEL -->
+    <div class="legend-area">
+        <div class="legend-streams">
+            <div class="legend-item">
+                <span class="legend-color-dot" style="background-color: var(--color-business);"></span>
+                <span>Business &amp; Adoption Track</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color-dot" style="background-color: var(--color-lowcode);"></span>
+                <span>App &amp; Integration Low-Code</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color-dot" style="background-color: var(--color-technical);"></span>
+                <span>Custom Agentic APIs</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color-dot" style="background: var(--color-expert-gradient);"></span>
+                <span>Pinnacle Expert Peak</span>
+            </div>
+        </div>
+        <div class="legend-instruction">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Tip: Hover over AB-100 or PL-600 to trace converging pipelines!</span>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT: DATA & DYNAMIC GRAPH RENDERING -->
+    <script>
+        // Database of active S-Tier & supporting credentials
+        const examDb = {
+            'ai-900': {
+                code: 'AI-900',
+                title: 'Azure AI Fundamentals',
+                level: 'Foundational Primer',
+                stream: 'Business & Adoption Stream',
+                color: 'var(--color-business)',
+                desc: 'The perfect 100% no-code conceptual starting point. Validates core vocabulary of cloud-based AI, natural language processing, vector search, RAG pipelines, and Microsoft\'s critical Responsible AI principles.',
+                duration: '1-2 Weeks (10-12 hours study)',
+                examLength: '45-60 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$130k - $150k AUD (Sydney PM baseline)',
+                roles: 'AI Enablement Specialist, Business Analyst, low-code PM',
+                topics: [
+                    'Machine Learning Workloads & Core Algorithms',
+                    'Computer Vision & Natural Language Processing (NLP) scenarios',
+                    'Azure OpenAI models & Generative AI conceptual mechanics',
+                    'Responsible AI Governance Framework (Fairness, Privacy, Safety)'
+                ],
+                rolesList: 'AI Project Manager, Business Change Specialist, Tech BA',
+                learningPath: 'ESI Learning Track: "Azure AI Fundamentals" conceptual modules'
+            },
+            'ai-901': {
+                code: 'AI-901',
+                title: 'Azure AI Fundamentals (Beta)',
+                level: 'Foundational Primer',
+                stream: 'Applied API/Technical Stream',
+                color: 'var(--color-technical)',
+                desc: 'A conceptual baseline designed for technology practitioners. Introduces the fundamentals of deploying pre-trained cognitive models programmatically on Microsoft Foundry and calling cloud APIs.',
+                duration: '2 Weeks (15 hours study)',
+                examLength: '45-60 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: 'N/A (Conceptual booster)',
+                roles: 'Junior low-code/AI engineer, Vibe Coder',
+                topics: [
+                    'Basic Python syntax calls and endpoint authentication',
+                    'Deploying AI solutions utilizing Microsoft Foundry CLI & REST APIs',
+                    'Cognitive Services API integration patterns and JSON payloads'
+                ],
+                rolesList: 'Junior Vibe Coder, Technology Consultant, App Maker',
+                learningPath: 'ESI Learning Track: "AI concepts for developers and technology professionals"'
+            },
+            'pl-900': {
+                code: 'PL-900',
+                title: 'Power Platform Fundamentals',
+                level: 'Foundational Primer',
+                stream: 'App & Integration Low-Code',
+                color: 'var(--color-lowcode)',
+                desc: 'Core conceptual baseline of the Microsoft low-code universe. Validates capability to explain the business value and configurations of drag-and-drop apps, background workflows, databases, and custom chatbot containers.',
+                duration: '1-2 Weeks (8-10 hours study)',
+                examLength: '45-60 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$135k - $150k AUD (Low-code baseline)',
+                roles: 'Low-code PM, Systems Analyst, Junior Consultant',
+                topics: [
+                    'Canvas Apps vs. Model-Driven visual app builders',
+                    'Power Automate cloud flows & Automated triggers',
+                    'Microsoft Dataverse secure relational cloud database',
+                    'Power Virtual Agents / Copilot Studio visual conversational trees'
+                ],
+                rolesList: 'Power Platform Specialist, Business Analyst, low-code PM',
+                learningPath: 'ESI Learning Track: "Microsoft Power Platform Fundamentals" modules'
+            },
+            'ab-730': {
+                code: 'AB-730',
+                title: 'AI Business Professional',
+                level: 'Associate Level',
+                stream: 'Business & Adoption Stream',
+                color: 'var(--color-business)',
+                desc: 'The premier corporate productivity standard. Validates capabilities in driving enterprise efficiency using Microsoft 365 Copilot, crafting dynamic multi-turn organizational prompt templates, and measuring ROI without code.',
+                duration: '2-3 Weeks (15-20 hours study)',
+                examLength: '45 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$150k - $175k AUD (Sydney Enterprise average)',
+                roles: 'AI Enablement Lead, Copilot Champion, Change Lead',
+                topics: [
+                    'Microsoft 365 Copilot Core suite integrations (Outlook, Word, Teams)',
+                    'Advanced Prompt Engineering (Context, output controls, multi-turn)',
+                    'AI Productivity metrics & Business Value ROI analysis',
+                    'Responsible AI guidelines & corporate compliance governance'
+                ],
+                rolesList: 'AI Adoption Manager, Copilot Enablement Specialist, Senior PM',
+                learningPath: 'ESI Learning Track: "Transform business workflows with generative AI"'
+            },
+            'ab-410': {
+                code: 'AB-410',
+                title: 'Intelligent Applications Builder',
+                level: 'Associate Level',
+                stream: 'App & Integration Low-Code',
+                color: 'var(--color-lowcode)',
+                desc: 'The sweet spot of low-code AI development. Proves you can visually build responsive canvas apps, automate complex backend logic via cloud flows, write Power Fx expressions, and link relational Dataverse databases directly to Copilots.',
+                duration: '3-4 Weeks (25-30 hours study)',
+                examLength: '120 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$160k - $185k AUD (Sydney Market average)',
+                roles: 'Intelligent App Developer, Power Platform Consultant, Solution Lead',
+                topics: [
+                    'Building visual Canvas & Model-Driven Power Apps with integrated Copilots',
+                    'Configuring relational tables, access controls, and security in Dataverse',
+                    'Creating complex multi-stage background automation in Power Automate',
+                    'Deploying pre-packaged solutions and writing Power Fx expressions'
+                ],
+                rolesList: 'Power Platform Developer, Low-Code Solutions Architect, BA Lead',
+                learningPath: 'ESI Learning Track: "Get started with AI-first solutions in Microsoft Power Platform"'
+            },
+            'ab-620': {
+                code: 'AB-620',
+                title: 'AI Agent Builder Associate',
+                level: 'Associate Level',
+                stream: 'Applied API/Technical Stream',
+                color: 'var(--color-technical)',
+                desc: 'Outstanding fit for vibe-coding capabilities in Cursor/Copilot. Validates agentic customization using Copilot Studio: topics, actions, OpenAPI REST integrations, multi-agent frameworks, computer use, and open standards.',
+                duration: '2-3 Weeks (20 hours study)',
+                examLength: '120 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$165k - $190k AUD (High-demand NSW contract rates)',
+                roles: 'AI Agent Developer, Conversational AI Engineer, Solutions Specialist',
+                topics: [
+                    'Copilot Studio Conversational Topic Design & Intent Mapping',
+                    'Retrieval-Augmented Generation (RAG) and index orchestration',
+                    'API connections using custom connectors, JSON arrays, & OpenAPI schemas',
+                    'Multi-agent stateful collaboration & Computer-Using Agents (Computer Use)',
+                    'Open protocols: Model Context Protocol (MCP) & Agent2Agent (A2A)'
+                ],
+                rolesList: 'AI Solutions Engineer, Copilot Studio Developer, Conversational Analyst',
+                learningPath: 'ESI Learning Track: "Design and build multi-agent solutions in Microsoft Copilot Studio"'
+            },
+            'ab-100': {
+                code: 'AB-100',
+                title: 'Agentic AI Business Solutions Architect',
+                level: 'Expert Peak Peak',
+                stream: 'Pinnacle Strategy & Architecture',
+                color: 'var(--color-expert)',
+                desc: 'The absolute pinnacle credential in the Microsoft AI track. Certifies expert architectural capability to translate complex enterprise requirements into secure, stateful multi-agent systems and govern model security.',
+                duration: '4-6 Weeks (35 hours study)',
+                examLength: '100 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$180k - $220k+ AUD (Sydney Enterprise Architect baseline)',
+                roles: 'AI Solutions Architect, Principal Low-Code Architect, AI Program Lead',
+                topics: [
+                    'Designing complex stateful multi-agent networks and orchestrations',
+                    'Implementing Model Context Protocol (MCP) & Agent2Agent (A2A) standards',
+                    'Hardening models against prompt manipulation, injections, and data leaks',
+                    'Enforcing data residency, secure compliance, and tenant environment strategy',
+                    'Formulating commercial ROI metrics & Application Lifecycle Management (ALM)'
+                ],
+                rolesList: 'AI Enterprise Architect, Solutions Lead, AI Capability Lead',
+                learningPath: 'ESI Learning Track: "Architecting agentic AI business solutions" (11 modules)'
+            },
+            'pl-600': {
+                code: 'PL-600',
+                title: 'Power Platform Solution Architect Expert',
+                level: 'Expert Peak Peak',
+                stream: 'Enterprise Architecture',
+                color: 'var(--color-expert-pl)',
+                desc: 'The gold-standard enterprise architect credential for low-code systems. Validates your capability to govern large tenant administration setups, design environments, secure authentication, and orchestrate ALM pipelines.',
+                duration: '4 Weeks (25 hours study)',
+                examLength: '120 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$180k - $210k+ AUD (Sydney Corporate baseline)',
+                roles: 'Enterprise Low-Code Architect, Power Platform Solution Architect',
+                topics: [
+                    'Enterprise solution envisioning, governance structures, and scale strategies',
+                    'Designing custom data integration topologies (Azure Service Bus, Webhooks)',
+                    'Establishing enterprise Application Lifecycle Management (ALM) & DevOps',
+                    'Hardening tenant environments, configuring identity controls, & availability'
+                ],
+                rolesList: 'Power Platform Solutions Architect, Low-Code Enterprise Lead',
+                learningPath: 'ESI Learning Track: "Architecting solutions with Power Platform" (12 modules)'
+            },
+            'ai-103': {
+                code: 'AI-103',
+                title: 'Azure AI Apps & Agents Developer',
+                level: 'Associate Level',
+                stream: 'Applied API/Technical Stream',
+                color: 'var(--color-technical)',
+                desc: 'The ultimate vibe-coding developer bridge. Validates your capability to design, develop, and deploy advanced Azure AI solutions and agents using Python scripts and Microsoft Foundry pipelines.',
+                duration: '3-4 Weeks (30 hours study)',
+                examLength: '120 Minutes',
+                cost: '$0 (100% free via ESI catalog)',
+                salary: '$170k - $195k+ AUD (Sydney Dev-focused baseline)',
+                roles: 'Azure AI Engineer, Applied AI Developer, Conversational Developer',
+                topics: [
+                    'Developing Generative AI applications utilizing Microsoft Foundry',
+                    'Building stateful custom AI Agents & Pipelines in Azure',
+                    'Implementing computer vision, image indexing, and spatial processing',
+                    'Implementing custom natural language models & sentiment extractors',
+                    'Integrating Python scripts and automated REST API connectors'
+                ],
+                rolesList: 'Applied AI Engineer, Technical AI Consultant, Vibe Coder',
+                learningPath: 'ESI Learning Track: "Develop AI apps and agents on Azure" (4 paths, ~30 hours)'
+            }
+        };
+
+        // Node-to-node dependency path mapping
+        const connections = [
+            { from: 'ai-900', to: 'ab-730', color: 'var(--color-business)' },
+            { from: 'ai-900', to: 'ab-620', color: 'var(--color-technical)' },
+            { from: 'pl-900', to: 'ab-410', color: 'var(--color-lowcode)' },
+            { from: 'pl-900', to: 'pl-600', color: 'var(--color-expert-pl)' },
+            { from: 'ab-730', to: 'ab-100', color: 'var(--color-expert)' },
+            { from: 'ab-410', to: 'ab-100', color: 'var(--color-expert)' },
+            { from: 'ab-410', to: 'pl-600', color: 'var(--color-expert-pl)' },
+            { from: 'ab-620', to: 'ab-100', color: 'var(--color-expert)' },
+            { from: 'ab-410', to: 'ab-620', color: 'rgba(6, 182, 212, 0.4)', type: 'dashed' },
+            { from: 'ai-900', to: 'ai-103', color: 'var(--color-technical)' },
+            { from: 'ai-103', to: 'ab-100', color: 'var(--color-expert)' }
+        ];
+
+        // Highlight Dependency Graph
+        const dependencyGraph = {
+            'ai-900': { prereqs: [], unlocks: ['ab-730', 'ab-620', 'ai-103'] },
+            'ai-901': { prereqs: [], unlocks: [] },
+            'pl-900': { prereqs: [], unlocks: ['ab-410', 'pl-600'] },
+            'ab-730': { prereqs: ['ai-900'], unlocks: ['ab-100'] },
+            'ab-410': { prereqs: ['pl-900'], unlocks: ['ab-100', 'pl-600', 'ab-620'] },
+            'ab-620': { prereqs: ['ai-900', 'ab-410'], unlocks: ['ab-100'] },
+            'ai-103': { prereqs: ['ai-900'], unlocks: ['ab-100'] },
+            'ab-100': { prereqs: ['ab-730', 'ab-410', 'ab-620', 'ai-103'], unlocks: [] },
+            'pl-600': { prereqs: ['ab-410', 'pl-900'], unlocks: [] }
+        };
+
+        // Recursive helpers to identify connected path trees
+        function getAncestors(id, visited = new Set()) {
+            if (!id || visited.has(id)) return visited;
+            visited.add(id);
+            const node = dependencyGraph[id];
+            if (node && node.prereqs) {
+                node.prereqs.forEach(prereq => getAncestors(prereq, visited));
+            }
+            return visited;
+        }
+
+        function getDescendants(id, visited = new Set()) {
+            if (!id || visited.has(id)) return visited;
+            visited.add(id);
+            const node = dependencyGraph[id];
+            if (node && node.unlocks) {
+                node.unlocks.forEach(unlock => getDescendants(unlock, visited));
+            }
+            return visited;
+        }
+
+        // Draw SVG path curves between card elements dynamically
+        function drawPathLines() {
+            const svg = document.getElementById('connection-svg');
+            svg.innerHTML = '';
+            const container = document.getElementById('map-container');
+            const rect = container.getBoundingClientRect();
+
+            connections.forEach(conn => {
+                const fromEl = document.getElementById(conn.from);
+                const toEl = document.getElementById(conn.to);
+                if (!fromEl || !toEl) return;
+
+                const rFrom = fromEl.getBoundingClientRect();
+                const rTo = toEl.getBoundingClientRect();
+
+                // Compute relative center positions
+                const fromX = (rFrom.left + rFrom.width / 2) - rect.left;
+                const toX = (rTo.left + rTo.width / 2) - rect.left;
+                
+                let fromY, toY;
+                let controlY1, controlY2;
+
+                if (rFrom.top > rTo.bottom) {
+                    // Source is vertically below target
+                    fromY = rFrom.top - rect.top;
+                    toY = rTo.bottom - rect.top;
+                    controlY1 = fromY - 45;
+                    controlY2 = toY + 45;
+                } else {
+                    // Source is vertically above target
+                    fromY = rFrom.bottom - rect.top;
+                    toY = rTo.top - rect.top;
+                    controlY1 = fromY + 45;
+                    controlY2 = toY - 45;
+                }
+
+                // Smooth S-Curve Bezier Path
+                const pathData = `M ${fromX} ${fromY} C ${fromX} ${controlY1}, ${toX} ${controlY2}, ${toX} ${toY}`;
+
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', pathData);
+                path.setAttribute('stroke', conn.color);
+                path.setAttribute('stroke-width', conn.type === 'dashed' ? '1.2' : '1.8');
+                path.setAttribute('fill', 'none');
+                path.setAttribute('opacity', '0.22');
+                if (conn.type === 'dashed') {
+                    path.setAttribute('stroke-dasharray', '4, 4');
+                }
+                path.setAttribute('class', `conn-line from-${conn.from} to-${conn.to}`);
+                path.style.transition = 'all 0.3s ease';
+
+                svg.appendChild(path);
+            });
+        }
+
+        // Highlight pathways on Hover
+        function highlightPaths(activeId) {
+            const container = document.getElementById('map-container');
+            container.classList.add('focus-mode');
+
+            const ancestors = getAncestors(activeId);
+            const descendants = getDescendants(activeId);
+            const activeNetwork = new Set([...ancestors, ...descendants]);
+
+            // Add highlight classes to connected cards
+            activeNetwork.forEach(id => {
+                const card = document.getElementById(id);
+                if (card) {
+                    card.classList.add('highlighted');
+                    if (id === activeId) card.classList.add('current');
+                }
+            });
+
+            // Highlight connections along highlighted pathways
+            connections.forEach(conn => {
+                // Connection is active if both nodes are in the highlighted network
+                // and they connect in an ancestor -> descendant direction
+                if (activeNetwork.has(conn.from) && activeNetwork.has(conn.to)) {
+                    const line = document.querySelector(`.conn-line.from-${conn.from}.to-${conn.to}`);
+                    if (line) {
+                        line.classList.add('active');
+                        line.style.setProperty('--active-color', conn.color);
+                    }
+                }
+            });
+        }
+
+        // Clear all active highlights
+        function clearHighlights() {
+            const container = document.getElementById('map-container');
+            container.classList.remove('focus-mode');
+
+            document.querySelectorAll('.card').forEach(card => {
+                card.classList.remove('highlighted', 'current');
+            });
+
+            document.querySelectorAll('.conn-line').forEach(line => {
+                line.classList.remove('active');
+            });
+        }
+
+        // Show Credential details in Sticky Explorer panel
+        function showExplorerDetails(examId) {
+            const data = examDb[examId];
+            if (!data) return;
+
+            document.getElementById('explorer-empty').style.display = 'none';
+            const activeContent = document.getElementById('explorer-active');
+            activeContent.style.display = 'flex';
+
+            // Populate text nodes
+            document.getElementById('exp-stream').innerText = data.stream;
+            document.getElementById('exp-level').innerText = data.level;
+            document.getElementById('exp-title').innerText = data.title;
+            
+            const codeTag = document.getElementById('exp-code');
+            codeTag.innerText = data.code;
+            
+            // Recolor code tags based on stream
+            codeTag.className = 'card-code-tag';
+            if (examId === 'ai-900' || examId === 'ab-730') codeTag.classList.add('tag-emerald');
+            else if (examId === 'pl-900' || examId === 'ab-410') codeTag.classList.add('tag-cyan');
+            else if (examId === 'ab-620' || examId === 'ai-901' || examId === 'ai-103') codeTag.classList.add('tag-indigo');
+            else if (examId === 'ab-100') codeTag.classList.add('tag-fuchsia');
+            else if (examId === 'pl-600') codeTag.classList.add('tag-pink');
+
+            document.getElementById('exp-desc').innerText = data.desc;
+            document.getElementById('exp-duration').innerText = data.duration;
+            document.getElementById('exp-exam-length').innerText = data.examLength;
+            document.getElementById('exp-cost').innerText = data.cost;
+            document.getElementById('exp-salary').innerText = data.salary;
+            document.getElementById('exp-roles').innerText = data.rolesList;
+            document.getElementById('exp-learning-path').innerText = data.learningPath;
+
+            // Inject Assessed Domains
+            const topicsList = document.getElementById('exp-topics-list');
+            topicsList.innerHTML = '';
+            
+            // Set dynamic bullet points custom colored
+            activeContent.style.setProperty('--active-color', data.color);
+
+            data.topics.forEach(topic => {
+                const div = document.createElement('div');
+                div.className = 'exp-list-item';
+                div.innerText = topic;
+                topicsList.appendChild(div);
+            });
+        }
+
+        // Initialize App listeners
+        window.addEventListener('load', () => {
+            drawPathLines();
+            
+            // Setup card interactions
+            document.querySelectorAll('.card').forEach(card => {
+                const examId = card.getAttribute('data-exam');
+                
+                card.addEventListener('mouseenter', () => {
+                    highlightPaths(examId);
+                    showExplorerDetails(examId);
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    clearHighlights();
+                });
+
+                card.addEventListener('click', () => {
+                    highlightPaths(examId);
+                    showExplorerDetails(examId);
+                });
+            });
+        });
+
+        // Redraw SVG path curves on window resize
+        window.addEventListener('resize', drawPathLines);
+    </script>
+</body>
+</html>
